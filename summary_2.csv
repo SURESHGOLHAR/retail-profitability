@@ -1,0 +1,13 @@
+area,category,sales,profit,margin_rank
+East,Stationery,8606530,2131614,1
+East,Technology,9351570,1227147,2
+East,Furniture,9545250,276601,3
+North,Stationery,8422430,2205563,1
+North,Technology,9091860,1186520,2
+North,Furniture,8993030,309192,3
+South,Stationery,9076160,2398045,1
+South,Technology,9000040,1316750,2
+South,Furniture,9108010,311908,3
+West,Stationery,8577430,2255181,1
+West,Technology,9306940,1221257,2
+West,Furniture,8624970,281186,3

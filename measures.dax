@@ -1,0 +1,4 @@
+Net sales = SUM(facts[sales])
+Total profit = SUM(facts[profit])
+Margin = DIVIDE([Total profit], [Net sales])
+Loss rows = COALESCE(CALCULATE(COUNTROWS(facts), KEEPFILTERS(facts[profit] < 0)),0)
